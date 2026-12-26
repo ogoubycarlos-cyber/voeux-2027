@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bonne et heureuse année 2027</title>
+    <meta
+      name="description"
+      content="À l’occasion de cette nouvelle année 2027, nous vous adressons nos vœux les plus sincères de santé, de paix, de bonheur et de réussite."
+    />
+    <meta name="theme-color" content="#0A1628" />
+
+    <!-- Open Graph / Partage WhatsApp, Facebook, LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Bonne et heureuse année 2027" />
+    <meta
+      property="og:description"
+      content="Nous vous adressons nos vœux les plus sincères de santé, de paix, de bonheur et de réussite pour 2027."
+    />
+    <meta property="og:image" content="assets/hero-bg.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bonne et heureuse année 2027" />
+    <meta
+      name="twitter:description"
+      content="Nos meilleurs vœux de santé, de paix, de bonheur et de réussite pour 2027."
+    />
+    <meta name="twitter:image" content="assets/hero-bg.jpg" />
+
+    <!-- Préchargement de l’image d’ambiance pour un affichage rapide -->
+    <link rel="preload" as="image" href="assets/hero-bg.jpg" />
+
+    <!-- Polices élégantes et lisibles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#voeux">Aller au message de vœux</a>
+
+    <!-- Canvas discret de particules et confettis dorés -->
+    <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+    <!-- En-tête sobre et raffiné -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#accueil" class="brand" aria-label="Accueil — Vœux 2027">
+          <div class="logo-slot" id="logo-slot">
+            <img
+              id="logo-image"
+              class="logo-image"
+              alt="Logo"
+              hidden
+            />
+            <div class="logo-placeholder" id="logo-placeholder">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 3l2.6 5.27L20 9.1l-4 3.9.94 5.5L12 15.9 7.06 18.5 8 13 4 9.1l5.4-.83L12 3z" />
+              </svg>
+              <span>Votre logo</span>
+            </div>
+          </div>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="#voeux">Vœux</a>
+          <a href="#partager">Partager</a>
+          <a href="#coordonnees">Coordonnées</a>
+        </nav>
+
+        <button
+          type="button"
+          class="btn btn-outline-gold btn-sm js-open-contact"
+        >
+          Nous contacter
+        </button>
+      </div>
+    </header>
+
+    <main id="accueil">
+      <!-- Section héro -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img
+            src="assets/hero-bg.jpg"
+            alt=""
+            class="hero-bg-image"
+            width="1920"
+            height="1080"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <div class="hero-vignette"></div>
+        </div>
+
+        <div class="container hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Carte de vœux officielle
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span class="eyebrow-line" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-year" aria-hidden="true">2027</p>
+
+          <h1 id="hero-title" class="hero-title">
+            Bonne et heureuse année 2027
+          </h1>
+
+          <div class="hero-divider" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M12 2l2.1 7.9L22 12l-7.9 2.1L12 22l-2.1-7.9L2 12l7.9-2.1L12 2z" />
+            </svg>
+            <span></span>
+          </div>
+
+          <p class="hero-brand-name js-display-name">
+            [ÉCRIRE VOTRE NOM OU LE NOM DE VOTRE ENTREPRISE]
+          </p>
+
+          <div class="hero-actions">
+            <a href="#voeux" class="btn btn-gold">
+              Lire nos vœux
+            </a>
+            <button type="button" class="btn btn-ghost js-open-contact">
+              Nous contacter
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          id="toggle-motion"
+          class="motion-toggle"
+          aria-label="Mettre en pause l’animation de lumières dorées"
+        >
+          <span class="motion-icon" aria-hidden="true"></span>
+          <span class="motion-label">Pause</span>
+        </button>
+      </section>
+
+      <!-- Section du message principal (carte papier de prestige) -->
+      <section id="voeux" class="section section-card-stage" aria-labelledby="greeting-heading">
+        <div class="container">
+          <article class="greeting-card reveal">
+            <!-- Coins dorés discrets -->
+            <span class="corner corner-tl" aria-hidden="true"></span>
+            <span class="corner corner-tr" aria-hidden="true"></span>
+            <span class="corner corner-bl" aria-hidden="true"></span>
+            <span class="corner corner-br" aria-hidden="true"></span>
+
+            <!-- Sceau bordeaux discret -->
+            <div class="wax-seal" aria-hidden="true">
+              <span>27</span>
+            </div>
+
+            <div class="greeting-layout">
+              <div class="greeting-copy">
+                <p class="card-kicker">Message officiel</p>
+                <h2 id="greeting-heading" class="card-title">
+                  Nos vœux pour cette nouvelle année
+                </h2>
+
+                <div class="card-prose">
+                  <p>
+                    «&nbsp;À l’occasion de cette nouvelle année 2027, nous vous adressons
+                    nos vœux les plus sincères de santé, de paix, de bonheur et de réussite.
+                  </p>
+                  <p>
+                    Que cette nouvelle année vous apporte de belles opportunités,
+                    de grands projets et beaucoup de prospérité. Nous vous remercions
+                    pour votre confiance et votre fidélité.
+                  </p>
+                  <p class="card-salutation">
+                    Bonne et heureuse année 2027&nbsp;!&nbsp;»
+                  </p>
+                </div>
+
+                <footer class="card-signature">
+                  <p class="signature-lead">Avec nos meilleurs vœux,</p>
+                  <p class="signature-name js-signature-name">
+                    [NOM OU NOM DE L’ENTREPRISE]
+                  </p>
+                </footer>
+              </div>
+
+              <!-- Emplacement pour la photo professionnelle -->
+              <aside class="photo-column" aria-label="Portrait professionnel">
+                <div class="photo-frame" id="photo-frame">
+                  <img
+                    id="photo-image"
+                    class="photo-image"
+                    alt="Portrait professionnel"
+                    loading="lazy"
+                    decoding="async"
+                    hidden
+                  />
+                  <div class="photo-placeholder" id="photo-placeholder">
+                    <div class="photo-silhouette" aria-hidden="true">
+                      <svg viewBox="0 0 80 80" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.3">
+                        <circle cx="40" cy="28" r="14" />
+                        <path d="M14 68c2.5-15 13-24 26-24s23.5 9 26 24" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                    <p class="photo-placeholder-title">Photo professionnelle</p>
+                    <p class="photo-placeholder-sub">
+                      Emplacement réservé à votre portrait
+                    </p>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+            <div class="card-pillars" aria-label="Valeurs">
+              <span>Confiance</span>
+              <i aria-hidden="true"></i>
+              <span>Excellence</span>
+              <i aria-hidden="true"></i>
+              <span>Prospérité</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section de partage -->
+      <section id="partager" class="section section-share" aria-labelledby="share-heading">
+        <div class="container share-inner reveal">
+          <p class="section-kicker">Partage</p>
+          <h2 id="share-heading" class="section-title">
+            Partager ces vœux autour de vous
+          </h2>
+          <p class="section-lead">
+            Transmettez facilement cette carte de vœux à vos clients, partenaires,
+            amis et relations professionnelles.
+          </p>
+
+          <!-- URL discrète ciblée par le bouton Copier le lien -->
+          <div class="share-url-preview">
+            <span class="share-url-label">Lien de la carte</span>
+            <span id="share-url-text" class="share-url-text"></span>
+          </div>
+
+          <div class="share-actions">
+            <a
+              id="btn-whatsapp"
+              class="btn btn-whatsapp"
+              href="#partager"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91A9.89 9.89 0 0 0 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-1.99 1.42-.51.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z" />
+              </svg>
+              Partager sur WhatsApp
+            </a>
+
+            <span class="copy-wrap">
+              <button
+                type="button"
+                id="btn-copy-link"
+                class="btn btn-gold"
+                command="--copy"
+                commandfor="share-url-text"
+              >
+                <svg class="icon-copy" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <svg class="icon-check" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Copier le lien</span>
+              </button>
+              <span class="copy-tip" role="status" aria-live="polite"></span>
+            </span>
+
+            <a
+              id="btn-email-share"
+              class="btn btn-outline-light"
+              href="#partager"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Envoyer par courrier électronique
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-burgundy js-open-contact"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              Nous contacter
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Coordonnées -->
+      <section id="coordonnees" class="section section-contact" aria-labelledby="contact-heading">
+        <div class="container reveal">
+          <div class="section-header-centered">
+            <p class="section-kicker">Coordonnées</p>
+            <h2 id="contact-heading" class="section-title">
+              Restons en contact en 2027
+            </h2>
+            <p class="section-lead">
+              Pour toute demande, collaboration ou échange, nous restons à votre
+              entière disposition.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <a id="card-phone" class="contact-card" href="#coordonnees">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <span class="contact-label">Téléphone</span>
+              <span class="contact-value js-phone">[VOTRE NUMÉRO]</span>
+            </a>
+
+            <a id="card-whatsapp" class="contact-card" href="#coordonnees" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91A9.89 9.89 0 0 0 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-1.99 1.42-.51.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z" />
+                </svg>
+              </div>
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value js-whatsapp">[VOTRE NUMÉRO WHATSAPP]</span>
+            </a>
+
+            <a id="card-email" class="contact-card" href="#coordonnees">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="M22 6l-10 7L2 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="contact-label">Adresse électronique</span>
+              <span class="contact-value js-email">[VOTRE ADRESSE E-MAIL]</span>
+            </a>
+
+            <div class="contact-card contact-card-static">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <span class="contact-label">Ville et pays</span>
+              <span class="contact-value js-location">[VOTRE VILLE ET VOTRE PAYS]</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page professionnel -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="footer-monogram" aria-hidden="true">2027</span>
+          <div>
+            <p class="footer-name js-signature-name">[NOM OU NOM DE L’ENTREPRISE]</p>
+            <p class="footer-tagline">Vœux officiels — Bonne et heureuse année 2027</p>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigation du pied de page">
+          <a href="#accueil">Accueil</a>
+          <a href="#voeux">Vœux</a>
+          <a href="#partager">Partager</a>
+          <a href="#coordonnees">Coordonnées</a>
+        </nav>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2027 <span class="js-signature-name">[NOM OU NOM DE L’ENTREPRISE]</span> — Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <!-- Boîte de dialogue native « Nous contacter » -->
+    <dialog id="contact-dialog" class="contact-dialog" closedby="any" aria-labelledby="contact-dialog-title">
+      <div class="dialog-surface">
+        <header class="dialog-header">
+          <div>
+            <p class="dialog-kicker">Contact direct</p>
+            <h2 id="contact-dialog-title" class="dialog-title">Nous contacter</h2>
+          </div>
+          <button
+            type="button"
+            class="dialog-close"
+            id="close-contact-dialog"
+            aria-label="Fermer la fenêtre de contact"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </header>
+
+        <p class="dialog-intro">
+          Retrouvez l’ensemble de nos coordonnées ci-dessous pour nous écrire ou
+          échanger directement avec <strong class="js-signature-name">[NOM OU NOM DE L’ENTREPRISE]</strong>.
+        </p>
+
+        <ul class="dialog-contact-list">
+          <li>
+            <span class="dialog-label">Téléphone</span>
+            <a id="dialog-phone" class="dialog-value js-phone" href="#coordonnees">[VOTRE NUMÉRO]</a>
+          </li>
+          <li>
+            <span class="dialog-label">WhatsApp</span>
+            <a id="dialog-whatsapp" class="dialog-value js-whatsapp" href="#coordonnees" target="_blank" rel="noopener noreferrer">[VOTRE NUMÉRO WHATSAPP]</a>
+          </li>
+          <li>
+            <span class="dialog-label">Adresse électronique</span>
+            <a id="dialog-email" class="dialog-value js-email" href="#coordonnees">[VOTRE ADRESSE E-MAIL]</a>
+          </li>
+          <li>
+            <span class="dialog-label">Ville et pays</span>
+            <span class="dialog-value js-location">[VOTRE VILLE ET VOTRE PAYS]</span>
+          </li>
+        </ul>
+
+        <p id="dialog-notice" class="dialog-notice" hidden>
+          Les coordonnées affichées sont encore des emplacements à personnaliser dans le fichier <code>config.js</code> avant la diffusion finale.
+        </p>
+
+        <div class="dialog-footer">
+          <button type="button" class="btn btn-gold" id="dialog-done-btn">Fermer</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Notification discrète et accessible -->
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="config.js"></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
